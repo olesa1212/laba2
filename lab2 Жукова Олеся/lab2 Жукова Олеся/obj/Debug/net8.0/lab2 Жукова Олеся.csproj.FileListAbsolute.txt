@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\obj\Debug\net8.0\lab2 Жукова Олеся.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\obj\Debug\net8.0\lab2 Жукова Олеся.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\obj\Debug\net8.0\lab2 Жукова Олеся.AssemblyInfo.cs
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\obj\Debug\net8.0\lab2 Жукова Олеся.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\bin\Debug\net8.0\lab2 Жукова Олеся.exe
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\bin\Debug\net8.0\lab2 Жукова Олеся.deps.json
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\bin\Debug\net8.0\lab2 Жукова Олеся.runtimeconfig.json
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\bin\Debug\net8.0\lab2 Жукова Олеся.dll
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\bin\Debug\net8.0\lab2 Жукова Олеся.pdb
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\obj\Debug\net8.0\lab2 Жукова Олеся.dll
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\obj\Debug\net8.0\refint\lab2 Жукова Олеся.dll
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\obj\Debug\net8.0\lab2 Жукова Олеся.pdb
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\obj\Debug\net8.0\lab2 Жукова Олеся.genruntimeconfig.cache
+C:\Users\User\source\repos\lab2 Жукова Олеся\lab2 Жукова Олеся\obj\Debug\net8.0\ref\lab2 Жукова Олеся.dll
